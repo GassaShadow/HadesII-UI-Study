@@ -103,19 +103,18 @@ Creation of optimized masks using Photoshop to support:
 
 ### HLSL Hand Feedback
 
-*(GIF showing pulse and glow reactions when hovering cards)*
+https://github.com/user-attachments/assets/ace4012b-e661-4c80-b68f-de2923656b11
+
 
 ### Procedural Radial Counter
 
-*(GIF showing parameterized fill and animation controls)*
+https://github.com/user-attachments/assets/4e3ef788-ad64-4e36-8775-514b80207bed
 
-### Card Hover Animation System
 
-*(GIF showing dynamic overlap and hierarchy correction)*
+### Card Equip
 
-### Equip VFX & Saturation Effects
+https://github.com/user-attachments/assets/35f383f9-07c9-4395-8bce-1caba17b262c
 
-*(GIF showing card selection and visual feedback)*
 
 ---
 
